@@ -67,3 +67,7 @@ AegisGallery is a fast media gallery app with a private encrypted vault and secu
 ⬇️ **[Download AegisGallery from MattsFreedomApps.com](https://mattsfreedomapps.com/download/AegisGallery)**
 
 App page: [MattsFreedomApps.com/AegisGallery](https://mattsfreedomapps.com/AegisGallery) · [Privacy Policy](https://mattsfreedomapps.com/apps/aegisgallery/privacy) · Support: [support@mattsfreedomapps.com](mailto:support@mattsfreedomapps.com?subject=AegisGallery%20support)
+
+---
+
+© 2026 Matthew L. A. Callihan — Matt's Freedom Apps. All rights reserved.
