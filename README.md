@@ -10,7 +10,7 @@ AegisGallery is a fast media gallery app with a private encrypted vault and secu
 
 ---
 
-🦄 Features
+🪄 Features
 
 **Browse Like a Gallery** — Folders-first browsing with photo counts and covers; gallery or list view per folder. Sort by newest, oldest, name, or size, and search your photos and your vault
 
