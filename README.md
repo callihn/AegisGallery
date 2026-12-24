@@ -1,4 +1,6 @@
-<p align="center"><a href="https://mattsfreedomapps.com/AegisGallery"><img src="https://mattsfreedomapps.com/assets/download-button.png" alt="Download AegisGallery free at MattsFreedomApps.com" width="320"></a></p>
+<p align="center"><a href="https://mattsfreedomapps.com/AegisGallery"><img src="https://mattsfreedomapps.com/assets/download-button-v5.png" alt="Download AegisGallery free at MattsFreedomApps.com" width="320"></a></p>
+
+<p align="center"><img src="https://mattsfreedomapps.com/assets/aegisgallery-icon.png" width="96" height="96" alt="AegisGallery icon"></p>
 
 # **AegisGallery**
 
